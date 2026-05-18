@@ -1,4 +1,4 @@
-# Segmentation Clients E-commerce Olist — K-Means Clustering
+# Segmentation Clients E-commerce Olist - K-Means Clustering
 
 ## Contexte
 Projet d'analyse de données sur le dataset public **Olist**,  
